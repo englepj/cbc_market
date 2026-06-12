@@ -1,0 +1,317 @@
+soc,title,wage,year
+11-1011,Chief Executives,293870,2025
+29-1229,"Physicians, All Other",277050,2025
+11-9121,Natural Sciences Managers,214620,2025
+29-1021,"Dentists, General",212290,2025
+11-9041,Architectural and Engineering Managers,205510,2025
+11-3021,Computer and Information Systems Managers,191210,2025
+11-3031,Financial Managers,184250,2025
+11-3061,Purchasing Managers,174460,2025
+11-9199,"Managers, All Other",174120,2025
+29-1131,Veterinarians,162480,2025
+11-2022,Sales Managers,159660,2025
+11-2021,Marketing Managers,158760,2025
+11-9032,"Education Administrators, Elementary and Secondary School",157860,2025
+17-2161,Nuclear Engineers,157770,2025
+15-2051,Data Scientists,157380,2025
+11-3121,Human Resources Managers,157240,2025
+29-1071,Physician Assistants,155300,2025
+23-1011,Lawyers,153860,2025
+29-1051,Pharmacists,152920,2025
+11-9021,Construction Managers,151260,2025
+11-1021,General and Operations Managers,150810,2025
+29-1171,Nurse Practitioners,150780,2025
+11-3051,Industrial Production Managers,149930,2025
+17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",148450,2025
+29-1041,Optometrists,148320,2025
+11-9111,Medical and Health Services Managers,145390,2025
+15-1241,Computer Network Architects,144210,2025
+13-2052,Personal Financial Advisors,142630,2025
+17-2081,Environmental Engineers,140210,2025
+17-2199,"Engineers, All Other",138940,2025
+17-2071,Electrical Engineers,138580,2025
+17-2041,Chemical Engineers,137890,2025
+19-1042,"Medical Scientists, Except Epidemiologists",137280,2025
+33-1012,First-Line Supervisors of Police and Detectives,136220,2025
+15-1252,Software Developers,135150,2025
+19-2099,"Physical Scientists, All Other",130150,2025
+17-2141,Mechanical Engineers,129450,2025
+17-2112,Industrial Engineers,129410,2025
+11-9141,"Property, Real Estate, and Community Association Managers",127420,2025
+41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",126740,2025
+11-3071,"Transportation, Storage, and Distribution Managers",125770,2025
+15-1211,Computer Systems Analysts,123950,2025
+19-2041,"Environmental Scientists and Specialists, Including Health",123690,2025
+19-5011,Occupational Health and Safety Specialists,123590,2025
+17-2051,Civil Engineers,123530,2025
+47-1011,First-Line Supervisors of Construction Trades and Extraction Workers,118990,2025
+29-1292,Dental Hygienists,117500,2025
+17-2072,"Electronics Engineers, Except Computer",115270,2025
+29-1141,Registered Nurses,114560,2025
+13-1075,Labor Relations Specialists,114010,2025
+17-1011,"Architects, Except Landscape and Naval",113500,2025
+33-1021,First-Line Supervisors of Fire Fighting and Prevention Workers,113090,2025
+19-2042,"Geoscientists, Except Hydrologists and Geographers",113030,2025
+17-3027,Mechanical Engineering Technicians,112060,2025
+13-1111,Management Analysts,111790,2025
+53-7021,Crane and Tower Operators,111710,2025
+29-1123,Physical Therapists,111200,2025
+27-3042,Technical Writers,110000,2025
+33-3021,Detectives and Criminal Investigators,108220,2025
+49-2094,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",107190,2025
+13-1199,"Business Operations Specialists, All Other",106180,2025
+29-2032,Diagnostic Medical Sonographers,106070,2025
+13-1041,Compliance Officers,104930,2025
+19-1013,Soil and Plant Scientists,104800,2025
+29-1122,Occupational Therapists,104760,2025
+19-1029,"Biological Scientists, All Other",104320,2025
+11-9051,Food Service Managers,104110,2025
+25-9031,Instructional Coordinators,104110,2025
+51-8021,Stationary Engineers and Boiler Operators,103570,2025
+33-3051,Police and Sheriff's Patrol Officers,103380,2025
+17-1022,Surveyors,103300,2025
+49-9044,Millwrights,102810,2025
+49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers",102520,2025
+27-3031,Public Relations Specialists,102230,2025
+29-1127,Speech-Language Pathologists,101990,2025
+15-1299,"Computer Occupations, All Other",101420,2025
+15-2041,Statisticians,100950,2025
+13-1151,Training and Development Specialists,100740,2025
+25-2031,"Secondary School Teachers, Except Special and Career/Technical Education",100310,2025
+15-1254,Web Developers,100250,2025
+11-9151,Social and Community Service Managers,99580,2025
+13-1051,Cost Estimators,99460,2025
+15-1244,Network and Computer Systems Administrators,99340,2025
+17-3026,Industrial Engineering Technicians,98560,2025
+47-2211,Sheet Metal Workers,97940,2025
+13-2011,Accountants and Auditors,97810,2025
+25-2023,"Career/Technical Education Teachers, Middle School",97070,2025
+33-1011,First-Line Supervisors of Correctional Officers,96240,2025
+25-2022,"Middle School Teachers, Except Special and Career/Technical Education",96050,2025
+25-2032,"Career/Technical Education Teachers, Secondary School",95980,2025
+19-1023,Zoologists and Wildlife Biologists,94860,2025
+47-2152,"Plumbers, Pipefitters, and Steamfitters",94650,2025
+47-2111,Electricians,94100,2025
+13-1020,Buyers and Purchasing Agents,94080,2025
+29-1126,Respiratory Therapists,94050,2025
+25-2021,"Elementary School Teachers, Except Special Education",93970,2025
+25-2058,"Special Education Teachers, Secondary School",93650,2025
+29-2034,Radiologic Technologists,93430,2025
+13-2031,Budget Analysts,92770,2025
+21-1012,"Educational, Guidance, School, and Vocational Counselors",92300,2025
+41-1012,First-Line Supervisors of Non-Retail Sales Workers,92010,2025
+25-2012,"Kindergarten Teachers, Except Special Education",91720,2025
+47-2132,"Insulation Workers, Mechanical",90620,2025
+13-2099,"Financial Specialists, All Other",90410,2025
+47-4011,Construction and Building Inspectors,90200,2025
+17-3023,Electrical and Electronics Engineering Technicians,89870,2025
+49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door",89670,2025
+19-3051,Urban and Regional Planners,89540,2025
+13-1071,Human Resources Specialists,89110,2025
+41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",88300,2025
+25-2057,"Special Education Teachers, Middle School",88120,2025
+47-4041,Hazardous Materials Removal Workers,88030,2025
+47-2073,Operating Engineers and Other Construction Equipment Operators,86880,2025
+13-2072,Loan Officers,86690,2025
+21-1092,Probation Officers and Correctional Treatment Specialists,85970,2025
+51-1011,First-Line Supervisors of Production and Operating Workers,85650,2025
+29-1011,Chiropractors,85540,2025
+41-3031,"Securities, Commodities, and Financial Services Sales Agents",85490,2025
+49-3021,Automotive Body and Related Repairers,85190,2025
+13-1081,Logisticians,84970,2025
+15-1231,Computer Network Support Specialists,84860,2025
+13-1161,Market Research Analysts and Marketing Specialists,84580,2025
+25-2051,"Special Education Teachers, Preschool",83580,2025
+49-9043,"Maintenance Workers, Machinery",82310,2025
+25-1194,"Vocational Education Teachers, Postsecondary",81630,2025
+25-3099,"Teachers and Instructors, All Other",81290,2025
+47-2151,Pipelayers,80890,2025
+17-3022,Civil Engineering Technicians,80490,2025
+27-1024,Graphic Designers,80400,2025
+17-3011,Architectural and Civil Drafters,80270,2025
+43-1011,First-Line Supervisors of Office and Administrative Support Workers,79970,2025
+31-9011,Massage Therapists,79810,2025
+43-6011,Executive Secretaries and Executive Administrative Assistants,79430,2025
+29-2061,Licensed Practical and Licensed Vocational Nurses,79240,2025
+15-1232,Computer User Support Specialists,78330,2025
+47-2051,Cement Masons and Concrete Finishers,78150,2025
+13-1031,"Claims Adjusters, Examiners, and Investigators",78080,2025
+33-2011,Firefighters,77650,2025
+47-2031,Carpenters,77060,2025
+29-1031,Dietitians and Nutritionists,76990,2025
+51-4041,Machinists,76070,2025
+33-3012,Correctional Officers and Jailers,75530,2025
+41-3091,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",75470,2025
+49-3042,"Mobile Heavy Equipment Mechanics, Except Engines",75360,2025
+51-8031,Water and Wastewater Treatment Plant and System Operators,75340,2025
+49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",75250,2025
+49-9041,Industrial Machinery Mechanics,75020,2025
+21-2011,Clergy,74880,2025
+19-4031,Chemical Technicians,74750,2025
+13-2020,Appraisers and Assessors of Real Estate,74740,2025
+39-5094,Skincare Specialists,74640,2025
+41-9022,Real Estate Sales Agents,74600,2025
+49-9052,Telecommunications Line Installers and Repairers,74400,2025
+21-1022,Healthcare Social Workers,74320,2025
+29-2055,Surgical Technologists,73980,2025
+13-1131,Fundraisers,73940,2025
+25-3011,Adult Basic and Secondary Education and Literacy Teachers and Instructors,73460,2025
+19-4099,"Life, Physical, and Social Science Technicians, All Other",73280,2025
+47-2081,Drywall and Ceiling Tile Installers,72750,2025
+11-9031,"Education Administrators, Preschool and Childcare Center/Program",72650,2025
+43-5031,"Police, Fire, and Ambulance Dispatchers",72170,2025
+17-3029,"Engineering Technicians, Except Drafters, All Other",70990,2025
+49-2098,Security and Fire Alarm Systems Installers,70970,2025
+51-9011,Chemical Equipment Operators and Tenders,70920,2025
+21-1099,"Community and Social Service Specialists, All Other",70900,2025
+51-4121,"Welders, Cutters, Solderers, and Brazers",70830,2025
+21-1021,"Child, Family, and School Social Workers",70700,2025
+45-1011,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",70320,2025
+49-2022,"Telecommunications Equipment Installers and Repairers, Except Line Installers",70030,2025
+23-2093,"Title Examiners, Abstractors, and Searchers",69940,2025
+47-2121,Glaziers,69890,2025
+49-9062,Medical Equipment Repairers,69880,2025
+31-2021,Physical Therapist Assistants,69270,2025
+35-1011,Chefs and Head Cooks,69230,2025
+49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,69230,2025
+47-2131,"Insulation Workers, Floor, Ceiling, and Wall",69200,2025
+43-5061,"Production, Planning, and Expediting Clerks",68960,2025
+47-2082,Tapers,68480,2025
+29-2010,Clinical Laboratory Technologists and Technicians,67870,2025
+17-3031,Surveying and Mapping Technicians,67600,2025
+53-7081,Refuse and Recyclable Material Collectors,66890,2025
+53-3032,Heavy and Tractor-Trailer Truck Drivers,66300,2025
+47-4051,Highway Maintenance Workers,66290,2025
+37-1012,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",66110,2025
+51-9124,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",65290,2025
+23-2011,Paralegals and Legal Assistants,65290,2025
+47-2181,Roofers,64500,2025
+43-3061,Procurement Clerks,64110,2025
+43-4061,"Eligibility Interviewers, Government Programs",64010,2025
+51-9012,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",63720,2025
+21-1023,Mental Health and Substance Abuse Social Workers,62750,2025
+43-4031,"Court, Municipal, and License Clerks",62730,2025
+45-2011,Agricultural Inspectors,62600,2025
+43-3051,Payroll and Timekeeping Clerks,62450,2025
+49-9071,"Maintenance and Repair Workers, General",62270,2025
+33-9093,Transportation Security Screeners,62140,2025
+41-1011,First-Line Supervisors of Retail Sales Workers,61790,2025
+49-3041,Farm Equipment Mechanics and Service Technicians,61640,2025
+21-1015,Rehabilitation Counselors,61610,2025
+47-2141,"Painters, Construction and Maintenance",60770,2025
+49-3023,Automotive Service Technicians and Mechanics,60180,2025
+29-2056,Veterinary Technologists and Technicians,60000,2025
+41-3021,Insurance Sales Agents,59690,2025
+33-9032,Security Guards,59640,2025
+39-1022,First-Line Supervisors of Personal Service Workers,59390,2025
+43-5051,Postal Service Clerks,59080,2025
+35-1012,First-Line Supervisors of Food Preparation and Serving Workers,59060,2025
+43-5052,Postal Service Mail Carriers,58990,2025
+49-3022,Automotive Glass Installers and Repairers,58960,2025
+47-2061,Construction Laborers,58850,2025
+27-3091,Interpreters and Translators,58720,2025
+43-6012,Legal Secretaries,58680,2025
+35-3031,Waiters and Waitresses,58600,2025
+37-1011,First-Line Supervisors of Housekeeping and Janitorial Workers,58600,2025
+27-2022,Coaches and Scouts,58550,2025
+35-3011,Bartenders,58550,2025
+43-3031,"Bookkeeping, Accounting, and Auditing Clerks",58000,2025
+47-4071,Septic Tank Servicers and Sewer Pipe Cleaners,57450,2025
+39-9031,Fitness Trainers and Aerobics Instructors,57030,2025
+29-2052,Pharmacy Technicians,56840,2025
+43-5032,"Dispatchers, Except Police, Fire, and Ambulance",56630,2025
+49-3092,Recreational Vehicle Service Technicians,56060,2025
+43-5011,Cargo and Freight Agents,55930,2025
+43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",55700,2025
+51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers",55620,2025
+19-4021,Biological Technicians,55340,2025
+43-4161,"Human Resources Assistants, Except Payroll and Timekeeping",55010,2025
+31-9099,"Healthcare Support Workers, All Other",54990,2025
+49-9099,"Installation, Maintenance, and Repair Workers, All Other",54630,2025
+31-9093,Medical Equipment Preparers,54310,2025
+49-2011,"Computer, Automated Teller, and Office Machine Repairers",54290,2025
+43-4131,Loan Interviewers and Clerks,54170,2025
+31-9091,Dental Assistants,54040,2025
+43-6013,Medical Secretaries,53900,2025
+43-3021,Billing and Posting Clerks,53810,2025
+27-1026,Merchandise Displayers and Window Trimmers,53360,2025
+21-1094,Community Health Workers,53320,2025
+39-5012,"Hairdressers, Hairstylists, and Cosmetologists",53290,2025
+31-9092,Medical Assistants,52900,2025
+49-3053,Outdoor Power Equipment and Other Small Engine Mechanics,52530,2025
+43-9061,"Office Clerks, General",52220,2025
+43-9199,"Office and Administrative Support Workers, All Other",50880,2025
+29-2081,"Opticians, Dispensing",50820,2025
+33-9091,Crossing Guards,50640,2025
+21-1093,Social and Human Service Assistants,50450,2025
+41-2022,Parts Salespersons,50410,2025
+43-4199,"Information and Record Clerks, All Other",49950,2025
+43-4051,Customer Service Representatives,49890,2025
+25-3021,Self-Enrichment Education Teachers,49410,2025
+13-2082,Tax Preparers,49050,2025
+29-2057,Ophthalmic Medical Technicians,49010,2025
+43-5071,"Shipping, Receiving, and Traffic Clerks",48820,2025
+53-3033,Light Truck or Delivery Services Drivers,48790,2025
+31-1131,Nursing Assistants,48650,2025
+43-9021,Data Entry Keyers,48640,2025
+51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders",48580,2025
+43-4121,"Library Assistants, Clerical",48370,2025
+37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",48330,2025
+51-2090,Miscellaneous Assemblers and Fabricators,48290,2025
+51-5112,Printing Press Operators,47860,2025
+39-5092,Manicurists and Pedicurists,47790,2025
+53-7051,Industrial Truck and Tractor Operators,47770,2025
+31-9097,Phlebotomists,47680,2025
+35-2012,"Cooks, Institution and Cafeteria",47670,2025
+41-2021,Counter and Rental Clerks,47640,2025
+43-3011,Bill and Account Collectors,47410,2025
+37-3011,Landscaping and Groundskeeping Workers,47190,2025
+31-1120,Home Health and Personal Care Aides,47170,2025
+43-3071,Tellers,46950,2025
+53-3031,Driver/Sales Workers,46530,2025
+29-2053,Psychiatric Technicians,46300,2025
+37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",46130,2025
+49-9098,"Helpers--Installation, Maintenance, and Repair Workers",45930,2025
+25-2011,"Preschool Teachers, Except Special Education",45780,2025
+39-9032,Recreation Workers,45400,2025
+27-4021,Photographers,45400,2025
+39-2021,Nonfarm Animal Caretakers,45270,2025
+51-3021,Butchers and Meat Cutters,45240,2025
+49-3093,Tire Repairers and Changers,45020,2025
+35-2014,"Cooks, Restaurant",44770,2025
+51-9199,"Production Workers, All Other",44620,2025
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand",44440,2025
+43-4171,Receptionists and Information Clerks,43870,2025
+51-3092,Food Batchmakers,43730,2025
+51-3011,Bakers,43410,2025
+35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,42850,2025
+31-9096,Veterinary Assistants and Laboratory Animal Caretakers,42850,2025
+51-9111,Packaging and Filling Machine Operators and Tenders,42820,2025
+41-2031,Retail Salespersons,42000,2025
+51-9198,Helpers--Production Workers,41770,2025
+53-7065,Stockers and Order Fillers,41660,2025
+43-5021,Couriers and Messengers,41370,2025
+27-1023,Floral Designers,41300,2025
+31-9095,Pharmacy Aides,41290,2025
+45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",41250,2025
+51-3099,"Food Processing Workers, All Other",41160,2025
+35-3041,"Food Servers, Nonrestaurant",41080,2025
+53-7061,Cleaners of Vehicles and Equipment,40920,2025
+41-9011,Demonstrators and Product Promoters,40720,2025
+53-7064,"Packers and Packagers, Hand",40470,2025
+37-2012,Maids and Housekeeping Cleaners,40040,2025
+53-6031,Automotive and Watercraft Service Attendants,40030,2025
+35-2021,Food Preparation Workers,39990,2025
+43-4081,"Hotel, Motel, and Resort Desk Clerks",39780,2025
+35-9021,Dishwashers,39500,2025
+31-9094,Medical Transcriptionists,38850,2025
+39-9011,Childcare Workers,38770,2025
+35-9031,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",38720,2025
+51-6011,Laundry and Dry-Cleaning Workers,38330,2025
+41-2011,Cashiers,38320,2025
+35-3023,Fast Food and Counter Workers,38230,2025
+35-2011,"Cooks, Fast Food",38130,2025
+39-3031,"Ushers, Lobby Attendants, and Ticket Takers",37410,2025
+33-9092,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",37270,2025
+39-3091,Amusement and Recreation Attendants,37130,2025
+45-2041,"Graders and Sorters, Agricultural Products",36140,2025
